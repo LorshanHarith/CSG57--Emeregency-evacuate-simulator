@@ -204,6 +204,67 @@ footer p {
     margin: 0;
 }
 
+.visitor-analytics {
+    max-width: 640px;
+    margin: 22px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(250, 204, 21, 0.35);
+}
+
+.visitor-analytics-title {
+    margin-bottom: 12px;
+    color: #FACC15;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.visitor-stats {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.visitor-stat {
+    min-width: 120px;
+    padding: 10px 16px 8px;
+    background-color: #2A2A2A;
+    border-radius: 8px;
+    border-bottom: 3px solid #DC2626;
+}
+
+.visitor-stat:nth-child(2) {
+    border-bottom-color: #F97316;
+}
+
+.visitor-stat:nth-child(3) {
+    border-bottom-color: #FACC15;
+}
+
+.visitor-stat-value {
+    display: block;
+    color: #FACC15;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.visitor-stat-label {
+    display: block;
+    margin-top: 2px;
+    color: #FFFFFF;
+    font-size: 12px;
+}
+
+.visitor-analytics-note {
+    margin-top: 10px;
+    color: #BBBBBB;
+    font-size: 12px;
+}
+
+
 
 /* =====================================
    RESPONSIVE DESIGN
